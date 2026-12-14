@@ -1,0 +1,1 @@
+document.querySelectorAll('figure img').forEach(img=>{function fallback(){img.hidden=true;img.style.display='none';const el=img.parentElement.querySelector('.figure-fallback');if(el)el.style.display='block';}img.addEventListener('error',fallback);if(img.complete&&!img.naturalWidth)fallback();});
